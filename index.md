@@ -1,8 +1,8 @@
 
 #Guide to alien language
 
-[image.md](./image.html)
-Welcome to the guide to alien language! Now lets start with the basics!
+Welcome to the guide to alien language! Aliens are real and you need to know how to communicate with them **CLICK TO SEE PROOF** [image.md](./image.html)
+Now lets start with the basics!
 
 ---
 
