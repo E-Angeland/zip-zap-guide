@@ -1,7 +1,7 @@
 Guide to alien language
 ======================
 Welcome to the guide to alien language! Aliens are real and you need to know how to communicate with them.
-**CLICK TO SEE PROOF** [image.md](./image.html)
+[**CLICK TO SEE PROOF**](./image.html)
 
 Now lets start with the basics!
 
