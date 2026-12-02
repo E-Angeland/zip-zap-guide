@@ -19,7 +19,7 @@ This is an insult word. Very offensive. DO NOT USE.
 
 
 <p align="center">
-  <img src="[https://tenor.com/view/dancing-dance-alien-storm-area51ayy-lmao-edition-gif-24793009]" alt="Dancing" width="300"
+  <img src="dancing-dance.gif" alt="Dancing alien" width="300"
        style="cursor: pointer;" title="Click to hide"
        onclick="this.style.transition='opacity 0.5s'; this.style.opacity='0'; setTimeout(() => this.remove(), 500)">
 </p>
