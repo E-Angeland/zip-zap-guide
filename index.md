@@ -14,7 +14,7 @@ The start of every sentence! Better practice it well as it is the most used word
 Contrary to popular belief, this word does not have a meaning and is merely used as filler to sound smart while speaking alien language.
 
 3.**zorp**
-This is an insult word. Very offensive. DO NOT USE.
+This is an insult word. Very offensive. **DO NOT USE.**
 To stimulate what will happen to your alien friend if you misuse the forbidden word; click on the dancing alien.
 
 
