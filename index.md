@@ -15,3 +15,8 @@ Contrary to popular belief, this word does not have a meaning and is merely used
 
 **3.zorp**
 This is an insult word. Very offensive. DO NOT USE.
+
+
+
+
+[dancing alien](https://tenor.com/view/dancing-dance-alien-storm-area51ayy-lmao-edition-gif-24793009)
