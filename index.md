@@ -25,3 +25,7 @@ To stimulate what will happen to your alien friend if you misuse the forbidden w
        style="cursor: pointer;" title="Click to hide"
        onclick="this.style.transition='opacity 2.5s'; this.style.opacity='0'; setTimeout(() => this.remove(), 500)">
 </p>
+
+
+[click to bring them back](.\index.md)
+{: style="text-align: right;"}
