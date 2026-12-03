@@ -21,11 +21,11 @@ To stimulate what will happen to your alien friend if you misuse the forbidden w
 
 
 <p align="center">
-  <img src="dancing-dance.gif" alt="Dancing alien" width="300"
+  <img src="dancing-dance.gif" alt="Dancing alien" width="200"
        style="cursor: pointer;" title="Click to hide"
        onclick="this.style.transition='opacity 2.5s'; this.style.opacity='0'; setTimeout(() => this.remove(), 500)">
 </p>
 
 
-[click to bring them back](.\index.md)
+[click to bring them back](.\index.html)
 {: style="text-align: right;"}
