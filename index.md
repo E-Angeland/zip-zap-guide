@@ -19,13 +19,8 @@ This is an insult word. Very offensive. **DO NOT USE.**
 To stimulate what will happen to your alien friend if you misuse the forbidden word; click on the dancing alien.
 
 
-
-<p align="center">
-  <img src="dancing-dance.gif" alt="Dancing alien" width="200"
-       style="cursor: pointer;" title="Click to hide"
-       onclick="this.style.transition='opacity 2.5s'; this.style.opacity='0'; setTimeout(() => this.remove(), 500)">
-</p>
-
+![Dancing alien](dancing-dance.gif){: width="200" style="cursor: pointer;" title="Click to hide" onclick="this.style.transition='opacity 3s'; this.style.opacity='0'; setTimeout(() => this.remove(), 500)"}
+{: style="text-align: center;"}
 
 [click to bring them back](.\index.html)
 {: style="text-align: right;"}
