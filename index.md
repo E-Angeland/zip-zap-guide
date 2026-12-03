@@ -22,5 +22,5 @@ To stimulate what will happen to your alien friend if you misuse the forbidden w
 ![Dancing alien](dancing-dance.gif){: width="200" style="cursor: pointer;" title="Click to hide" onclick="this.style.transition='opacity 2.5s'; this.style.opacity='0'; setTimeout(() => this.remove(), 500)"}
 {: style="text-align: center;"}
 
-[click to bring them back](.\index.html)
+[*click to bring them back*](.\index.html)
 {: style="text-align: right;"}
