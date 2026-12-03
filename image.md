@@ -2,4 +2,4 @@
 
 Pretty cool huh?
 
-<-- [click to go back](./index.html)
+[*<-- click to go back*](./index.html)
